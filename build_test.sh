@@ -6,6 +6,8 @@ SOURCE="build.c"
 OUTPUT="arena.exe"
 
 CC=gcc
+
+INCLUDE="-I./include"
 CFLAGS="-Wall -Wextra -g"
 
-$CC $CFLAGS $SOURCE -o $OUTPUT
+$CC $INCLUDE $CFLAGS $SRC $SOURCE -o $OUTPUT
