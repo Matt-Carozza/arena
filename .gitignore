@@ -1,1 +1,3 @@
-arena.exe
+*.exe
+*.a
+*.o
